@@ -14675,6 +14675,866 @@
    }
   },
   {
+   "id": 6025,
+   "title": "12 Ogólnopolska Liga Netrunnera : Standard",
+   "date": "2026.11.01.",
+   "type": "gnk / seasonal",
+   "format": "standard",
+   "cardpool": "Vantage Point",
+   "banlist": "26.08",
+   "formality": "casual",
+   "players": 33,
+   "cut_size": 0,
+   "winner": {
+    "player": "davz131",
+    "rank_swiss": 1,
+    "rank_top": null,
+    "corp": {
+     "identity": "The Shadow: Pulling the Strings",
+     "faction": "neutral-corp",
+     "url": null,
+     "nrdb_id": "00005"
+    },
+    "runner": {
+     "identity": "The Masque: Cyber General",
+     "faction": "neutral-runner",
+     "url": null,
+     "nrdb_id": "00006"
+    }
+   },
+   "corp": {
+    "The Shadow: Pulling the Strings": {
+     "count": 23,
+     "cut": 0,
+     "wins": 1,
+     "faction": "neutral-corp",
+     "nrdb_id": "00005",
+     "best_rank": 1,
+     "ranks": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      19,
+      20,
+      21,
+      22,
+      25,
+      26,
+      29,
+      31,
+      32,
+      33
+     ]
+    },
+    "GameNET: Where Dreams are Real": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "nbn",
+     "nrdb_id": "26113",
+     "best_rank": 5,
+     "ranks": [
+      5
+     ]
+    },
+    "Ampère: Cybernetics For Anyone": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "neutral-corp",
+     "nrdb_id": "33128",
+     "best_rank": 10,
+     "ranks": [
+      10
+     ]
+    },
+    "AU Co.: The Gold Standard in Clones": {
+     "count": 3,
+     "cut": 0,
+     "wins": 0,
+     "faction": "jinteki",
+     "nrdb_id": "35046",
+     "best_rank": 14,
+     "ranks": [
+      14,
+      17,
+      18
+     ]
+    },
+    "Weyland Consortium: Built to Last": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "weyland-consortium",
+     "nrdb_id": "30059",
+     "best_rank": 23,
+     "ranks": [
+      23
+     ]
+    },
+    "Poétrï Luxury Brands: All the Rage": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "haas-bioroid",
+     "nrdb_id": "35036",
+     "best_rank": 24,
+     "ranks": [
+      24
+     ]
+    },
+    "Jinteki: Restoring Humanity": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "jinteki",
+     "nrdb_id": "30043",
+     "best_rank": 27,
+     "ranks": [
+      27
+     ]
+    },
+    "Nuvem SA: Law of the Land": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "weyland-consortium",
+     "nrdb_id": "34121",
+     "best_rank": 28,
+     "ranks": [
+      28
+     ]
+    },
+    "The Syndicate: Profit over Principle": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "neutral-corp",
+     "nrdb_id": "30077",
+     "best_rank": 30,
+     "ranks": [
+      30
+     ]
+    }
+   },
+   "runner": {
+    "The Masque: Cyber General": {
+     "count": 23,
+     "cut": 0,
+     "wins": 1,
+     "faction": "neutral-runner",
+     "nrdb_id": "00006",
+     "best_rank": 1,
+     "ranks": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      15,
+      16,
+      19,
+      20,
+      21,
+      22,
+      25,
+      26,
+      29,
+      31,
+      32,
+      33
+     ]
+    },
+    "Hiram “0mission” Svensson: Shadow of the Past": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "shaper",
+     "nrdb_id": "36017",
+     "best_rank": 5,
+     "ranks": [
+      5
+     ]
+    },
+    "Nova Initiumia: Catalyst & Impetus": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "neutral-runner",
+     "nrdb_id": "33093",
+     "best_rank": 10,
+     "ranks": [
+      10
+     ]
+    },
+    "Magdalene Keino-Chemutai: Cryptarchitect": {
+     "count": 3,
+     "cut": 0,
+     "wins": 0,
+     "faction": "shaper",
+     "nrdb_id": "35024",
+     "best_rank": 14,
+     "ranks": [
+      14,
+      17,
+      24
+     ]
+    },
+    "Virtual Intelligence, P.I.: “You Can Call Me Vic”": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "criminal",
+     "nrdb_id": "36009",
+     "best_rank": 18,
+     "ranks": [
+      18
+     ]
+    },
+    "Ryō “Phoenix” Ōno: Out of the Ashes": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "anarch",
+     "nrdb_id": "35001",
+     "best_rank": 23,
+     "ranks": [
+      23
+     ]
+    },
+    "Captain Padma Isbister: Intrepid Explorer": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "shaper",
+     "nrdb_id": "33021",
+     "best_rank": 27,
+     "ranks": [
+      27
+     ]
+    },
+    "Lat: Ethical Freelancer": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "shaper",
+     "nrdb_id": "26019",
+     "best_rank": 28,
+     "ranks": [
+      28
+     ]
+    },
+    "The Catalyst: Convention Breaker": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "neutral-runner",
+     "nrdb_id": "30076",
+     "best_rank": 30,
+     "ranks": [
+      30
+     ]
+    }
+   },
+   "winrates": {
+    "corp": {
+     "Poétrï Luxury Brands: All the Rage": {
+      "wins": 5.0,
+      "ties": 0,
+      "games": 9
+     },
+     "Weyland Consortium: Built to Last": {
+      "wins": 6.0,
+      "ties": 0,
+      "games": 10
+     },
+     "Jinteki: Restoring Humanity": {
+      "wins": 4.0,
+      "ties": 0,
+      "games": 8
+     },
+     "GameNET: Where Dreams are Real": {
+      "wins": 7.0,
+      "ties": 0,
+      "games": 10
+     },
+     "The Syndicate: Profit over Principle": {
+      "wins": 3.0,
+      "ties": 0,
+      "games": 7
+     },
+     "Nuvem SA: Law of the Land": {
+      "wins": 7.0,
+      "ties": 0,
+      "games": 10
+     },
+     "AU Co.: The Gold Standard in Clones": {
+      "wins": 18.0,
+      "ties": 0,
+      "games": 30
+     },
+     "Ampère: Cybernetics For Anyone": {
+      "wins": 7.0,
+      "ties": 0,
+      "games": 10
+     }
+    },
+    "runner": {
+     "Magdalene Keino-Chemutai: Cryptarchitect": {
+      "wins": 11.0,
+      "ties": 0,
+      "games": 29
+     },
+     "Ryō \"Phoenix\" Ōno: Out of the Ashes": {
+      "wins": 3.0,
+      "ties": 0,
+      "games": 10
+     },
+     "Captain Padma Isbister: Intrepid Explorer": {
+      "wins": 1.0,
+      "ties": 0,
+      "games": 8
+     },
+     "Hiram \"0mission\" Svensson: Shadow of the Past": {
+      "wins": 5.0,
+      "ties": 0,
+      "games": 10
+     },
+     "The Catalyst: Convention Breaker": {
+      "wins": 2.0,
+      "ties": 0,
+      "games": 7
+     },
+     "Lat: Ethical Freelancer": {
+      "wins": 1.0,
+      "ties": 0,
+      "games": 10
+     },
+     "Nova Initiumia: Catalyst & Impetus": {
+      "wins": 4.0,
+      "ties": 0,
+      "games": 10
+     },
+     "Virtual Intelligence, P.I.: \"You Can Call Me Vic\"": {
+      "wins": 3.0,
+      "ties": 0,
+      "games": 10
+     }
+    },
+    "matchups": {
+     "Nuvem SA: Law of the Land\tMagdalene Keino-Chemutai: Cryptarchitect": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 2
+     },
+     "AU Co.: The Gold Standard in Clones\tLat: Ethical Freelancer": {
+      "corp_wins": 3.0,
+      "ties": 0,
+      "games": 3
+     },
+     "AU Co.: The Gold Standard in Clones\tNova Initiumia: Catalyst & Impetus": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 2
+     },
+     "Ampère: Cybernetics For Anyone\tVirtual Intelligence, P.I.: \"You Can Call Me Vic\"": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Nuvem SA: Law of the Land\tVirtual Intelligence, P.I.: \"You Can Call Me Vic\"": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Poétrï Luxury Brands: All the Rage\tCaptain Padma Isbister: Intrepid Explorer": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Jinteki: Restoring Humanity\tMagdalene Keino-Chemutai: Cryptarchitect": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Weyland Consortium: Built to Last\tNova Initiumia: Catalyst & Impetus": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Ampère: Cybernetics For Anyone\tRyō \"Phoenix\" Ōno: Out of the Ashes": {
+      "corp_wins": 0.0,
+      "ties": 0,
+      "games": 1
+     },
+     "GameNET: Where Dreams are Real\tMagdalene Keino-Chemutai: Cryptarchitect": {
+      "corp_wins": 0.0,
+      "ties": 0,
+      "games": 1
+     },
+     "AU Co.: The Gold Standard in Clones\tHiram \"0mission\" Svensson: Shadow of the Past": {
+      "corp_wins": 2.0,
+      "ties": 0,
+      "games": 2
+     },
+     "Jinteki: Restoring Humanity\tNova Initiumia: Catalyst & Impetus": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Ampère: Cybernetics For Anyone\tCaptain Padma Isbister: Intrepid Explorer": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Ampère: Cybernetics For Anyone\tMagdalene Keino-Chemutai: Cryptarchitect": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "AU Co.: The Gold Standard in Clones\tRyō \"Phoenix\" Ōno: Out of the Ashes": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Weyland Consortium: Built to Last\tVirtual Intelligence, P.I.: \"You Can Call Me Vic\"": {
+      "corp_wins": 0.0,
+      "ties": 0,
+      "games": 1
+     },
+     "GameNET: Where Dreams are Real\tVirtual Intelligence, P.I.: \"You Can Call Me Vic\"": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Weyland Consortium: Built to Last\tMagdalene Keino-Chemutai: Cryptarchitect": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "Poétrï Luxury Brands: All the Rage\tRyō \"Phoenix\" Ōno: Out of the Ashes": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "The Syndicate: Profit over Principle\tMagdalene Keino-Chemutai: Cryptarchitect": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     },
+     "AU Co.: The Gold Standard in Clones\tThe Catalyst: Convention Breaker": {
+      "corp_wins": 1.0,
+      "ties": 0,
+      "games": 1
+     }
+    },
+    "players": {
+     "nopius": {
+      "corp": {
+       "wins": 7.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 2.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "staniach21": {
+      "corp": {
+       "wins": 7.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 8.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "pewniak747": {
+      "corp": {
+       "wins": 3.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 3.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "battle_fennec": {
+      "corp": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 5.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "gruntownie": {
+      "corp": {
+       "wins": 5.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "spawacz": {
+      "corp": {
+       "wins": 7.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 3.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "nervousnightjar": {
+      "corp": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "torquemada": {
+      "corp": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 2.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "veti": {
+      "corp": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 5.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "cptnbutler": {
+      "corp": {
+       "wins": 5.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 2.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "henader": {
+      "corp": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 3.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "buachu": {
+      "corp": {
+       "wins": 1.0,
+       "ties": 0,
+       "games": 3
+      },
+      "runner": {
+       "wins": 2.0,
+       "ties": 0,
+       "games": 3
+      }
+     },
+     "minstrel": {
+      "corp": {
+       "wins": 7.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "professorruxa": {
+      "corp": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 8
+      },
+      "runner": {
+       "wins": 1.0,
+       "ties": 0,
+       "games": 8
+      }
+     },
+     "kris_casual": {
+      "corp": {
+       "wins": 7.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 5.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "vallarr": {
+      "corp": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 3.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "vesper": {
+      "corp": {
+       "wins": 3.0,
+       "ties": 0,
+       "games": 7
+      },
+      "runner": {
+       "wins": 2.0,
+       "ties": 0,
+       "games": 7
+      }
+     },
+     "giventofly": {
+      "corp": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 5.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "zombiak": {
+      "corp": {
+       "wins": 7.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 1.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "aku": {
+      "corp": {
+       "wins": 5.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 5.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "@bookkeeper": {
+      "corp": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "matuszczak": {
+      "corp": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 9.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "vernez": {
+      "corp": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "blushtoff": {
+      "corp": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "dez": {
+      "corp": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 3.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "bazukinier": {
+      "corp": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 2.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "krzysztor99": {
+      "corp": {
+       "wins": 7.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 3.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "olus2000": {
+      "corp": {
+       "wins": 7.0,
+       "ties": 0,
+       "games": 10
+      },
+      "runner": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 10
+      }
+     },
+     "inermis2": {
+      "corp": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 5.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "davz131": {
+      "corp": {
+       "wins": 8.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 6.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "jagoten": {
+      "corp": {
+       "wins": 4.0,
+       "ties": 0,
+       "games": 9
+      },
+      "runner": {
+       "wins": 2.0,
+       "ties": 0,
+       "games": 9
+      }
+     },
+     "ssosii": {
+      "corp": {
+       "wins": 1.0,
+       "ties": 0,
+       "games": 5
+      },
+      "runner": {
+       "wins": 0.0,
+       "ties": 0,
+       "games": 5
+      }
+     }
+    },
+    "corp_side_wins": 169.0,
+    "games": 290
+   }
+  },
+  {
    "id": 5816,
    "title": "Jacking Out; Farewell to Vancouver",
    "date": "2026.10.31.",

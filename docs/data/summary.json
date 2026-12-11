@@ -2,6 +2,84 @@
  "season_start": "2026-01-01",
  "tournaments": [
   {
+   "id": 5997,
+   "title": "Dezember Learn2Play @ B-Side Münster",
+   "date": "2026.12.09.",
+   "type": "──── community events ────",
+   "format": "startup",
+   "cardpool": "Vantage Point",
+   "banlist": "",
+   "formality": "casual",
+   "players": 2,
+   "cut_size": 0,
+   "winner": {
+    "player": "sciurus_vulgaris",
+    "rank_swiss": 1,
+    "rank_top": null,
+    "corp": {
+     "identity": "NBN: Reality Plus",
+     "faction": "nbn",
+     "url": null,
+     "nrdb_id": "30051"
+    },
+    "runner": {
+     "identity": "Virtual Intelligence, P.I.: “You Can Call Me Vic”",
+     "faction": "criminal",
+     "url": null,
+     "nrdb_id": "36009"
+    }
+   },
+   "corp": {
+    "NBN: Reality Plus": {
+     "count": 1,
+     "cut": 0,
+     "wins": 1,
+     "faction": "nbn",
+     "nrdb_id": "30051",
+     "best_rank": 1,
+     "ranks": [
+      1
+     ]
+    },
+    "The Zwicky Group: Invisible Hands": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "weyland-consortium",
+     "nrdb_id": "35069",
+     "best_rank": 2,
+     "ranks": [
+      2
+     ]
+    }
+   },
+   "runner": {
+    "Virtual Intelligence, P.I.: “You Can Call Me Vic”": {
+     "count": 1,
+     "cut": 0,
+     "wins": 1,
+     "faction": "criminal",
+     "nrdb_id": "36009",
+     "best_rank": 1,
+     "ranks": [
+      1
+     ]
+    },
+    "Zahya Sadeghi: Versatile Smuggler": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "criminal",
+     "nrdb_id": "30010",
+     "best_rank": 2,
+     "ranks": [
+      2
+     ]
+    }
+   },
+   "winrates": null
+  },
+  {
    "id": 5996,
    "title": "Torino CTK",
    "date": "2026.12.06.",
@@ -607,17 +685,17 @@
    "cardpool": "Vantage Point",
    "banlist": "",
    "formality": "casual",
-   "players": 10,
+   "players": 9,
    "cut_size": 0,
    "winner": {
-    "player": "Djaf",
+    "player": "rubenpieters",
     "rank_swiss": 1,
     "rank_top": null,
     "corp": {
-     "identity": "Jinteki: Restoring Humanity",
-     "faction": "jinteki",
+     "identity": "LEO Construction: Labor Solutions",
+     "faction": "haas-bioroid",
      "url": null,
-     "nrdb_id": "30043"
+     "nrdb_id": "35035"
     },
     "runner": {
      "identity": "Tāo Salonga: Telepresence Magician",
@@ -627,22 +705,10 @@
     }
    },
    "corp": {
-    "Jinteki: Restoring Humanity": {
-     "count": 2,
-     "cut": 0,
-     "wins": 1,
-     "faction": "jinteki",
-     "nrdb_id": "30043",
-     "best_rank": 1,
-     "ranks": [
-      1,
-      6
-     ]
-    },
     "LEO Construction: Labor Solutions": {
      "count": 2,
      "cut": 0,
-     "wins": 0,
+     "wins": 1,
      "faction": "haas-bioroid",
      "nrdb_id": "35035",
      "best_rank": 1,
@@ -672,6 +738,17 @@
      "ranks": [
       4,
       5
+     ]
+    },
+    "Jinteki: Restoring Humanity": {
+     "count": 1,
+     "cut": 0,
+     "wins": 0,
+     "faction": "jinteki",
+     "nrdb_id": "30043",
+     "best_rank": 6,
+     "ranks": [
+      6
      ]
     },
     "NBN: Reality Plus": {
@@ -710,14 +787,13 @@
    },
    "runner": {
     "Tāo Salonga: Telepresence Magician": {
-     "count": 3,
+     "count": 2,
      "cut": 0,
      "wins": 1,
      "faction": "shaper",
      "nrdb_id": "30019",
      "best_rank": 1,
      "ranks": [
-      1,
       1,
       6
      ]
